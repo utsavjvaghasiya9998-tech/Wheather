@@ -1,0 +1,469 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link href="./output.css" rel="stylesheet"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+        html{
+            scroll-behavior: smooth;
+        }
+        .roboto-mono {
+            font-family: "Roboto Mono", monospace;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-50 md:mx-4">
+    <!-- header start -->
+    <div class="container mx-auto md:sticky md:top-4 md:z-3 my-4 sm:sticky max-sm:top-0">
+        <main class="w-full md:px-8 md:py -3">
+            <nav
+                class="flex justify-between items-center max-sm:bg-white p-3 max-sm:shadow-md max-sm:z-100 max-sm:rounded-b-lg">
+                <h2 id="logo" class="text-black font-bold text-xl max-sm:mx-4 max-sm:block">Area</h2>
+                <button id="menu-btn" class="sm:hidden text-black text-2xl max-sm:mx-4"
+                    onclick="toggleMenu()">☰</button>
+                <button id="close-btn" class="hidden sm:hidden max-sm:mx-4" onclick="toggleMenu()">
+                    <img src="./image/Close icon.png" alt="close button" class="w-6 h-6">
+                </button>
+                <ul
+                    class="hidden sm:flex space-x-6 text-black font-bold text-sm sticky top-0 backdrop-blur-md bg-white/40 p-3 shadow-md z-50 rounded-3xl">
+                    <li class="hover:text-gray-400"><a href="#benefits" >Benefits</a></li>
+                    <li class="hover:text-gray-400"><a href="#Specifications">Specifications</a></li>
+                    <li class="hover:text-gray-400"><a href="#How-to">How-to</a></li>
+                    <li class="hover:text-gray-400"><a href="#Contact">Contact Us</a></li>
+                </ul>
+                <div class=" hidden sm:flex  bg-[#485C11] w-max px-3 space-x-1 py-2 rounded-2xl justify-center  "
+                    id="button">
+                    <a href="#" class=" text-white   text-sm font-medium ">Learn
+                        More </a>
+                    <img src="./image/Arrow.svg" alt="ero" class="w-2" />
+                </div>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu"
+                class="hidden bg-white/60 backdrop-blur-md shadow-md px-4 pt-6 transition-all duration-500 ease-in-out h-[390px] rounded-b-2xl">
+
+                <div class="flex flex-col space-y-7 px-3 text-black text-sm lg:hidden ">
+                    <a class="border-t-gray-200 border-t pt-5" href="#">Benefits</a>
+                    <a class="border-t-gray-200 border-t pt-5" href="#">Specifications</a>
+                    <a class="border-t-gray-200 border-t pt-5" href="#">How-to</a>
+                    <a class="border-t-gray-200 border-t pt-5" href="#">Contact Us</a>
+                </div>
+
+                <div class="flex bg-[#485C11] w-max px-3 space-x-2 py-2 mt-12 rounded-2xl justify-center my-2"
+                    id="button">
+                    <a href="#" class="text-white text-sm font-medium">Learn More</a>
+                    <img src="./image/Arrow.svg" alt="arrow" class="w-2" />
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <!-- header end -->
+
+    <!-- hero section start -->
+
+    <section>
+        <div class="md:block hidden">
+            <img src="./image/Header.png" alt="home" class=" w-full p-4 h-auto">
+        </div>
+        <div class="md:hidden sm:block hidden">
+            <img src="./image/Header-1.png" alt="home" class="w-full p-4 h-auto">
+        </div>
+        <div class="sm:hidden block">
+            <img src="./image/Header-2.png" alt="home" class=" w-full p-4">
+        </div>
+        <div class="m-4 border-b border-b-gray-200 pb-3">
+            <p class="mx-4 text-gray-400 text-xl ">Trusted BY:</p>
+            <img src="./image/Logo Row.png" alt="logo" class="md:block hidden">
+            <img src="./image/Logo Row-1.png" alt="logo" class="md:hidden sm:block hidden">
+            <img src="./image/Logo Row-2.png" alt="logo" class="sm:hidden block">
+        </div>
+    </section>
+
+    <!-- hero section end -->
+
+    <!-- benefits sectiion start -->
+    <div class="flex flex-col space-y-5 my-10 pb-12" id="benefits">
+        <p class="m-4 text-gray-400 text-[15px] roboto-mono">Benefits</p>
+        <h1 class="font-bold text-5xl m-4">We’ve cracked the code.</h1>
+        <p class="m-4 text-gray-400">Area provides real insights, without the data overload.</p>
+    </div>
+    <!-- benefits sectiion end -->
+
+    <!-- after benefits section start -->
+    <section>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+            <div class="mx-5 py-10  flex flex-col space-y-3  border-t border-t-gray-300">
+                <img src="./image/Cable icon.png" alt="Cable" class="w-5 pb-3 ">
+                <p class=" text-[15px]">Amplify Insights</p>
+                <p class="text-[16px] text-gray-500 ">Unlock data-driven decisions with comprehensive analytics,
+                    revealing key opportunities for strategic regional growth.</p>
+            </div>
+            <div class="mx-5 py-10 flex flex-col space-y-3  border-t border-t-gray-300">
+                <img src="./image/Vector.png" alt="Cable" class="w-5 pb-3 ">
+                <p class=" text-[15px]">Control Your Global Presence</p>
+                <p class="text-[16px] text-gray-500 ">Manage and track satellite offices, ensuring consistent
+                    performance and streamlined operations everywhere.</p>
+            </div>
+            <div class="mx-5 py-10  flex flex-col space-y-3  border-t border-t-gray-300">
+                <img src="./image/Account icon.png" alt="Cable" class="w-5 pb-3">
+                <p class=" text-[15px]">Remove Language Barriers</p>
+                <p class="text-[16px] text-gray-500 ">Adapt to diverse markets with built-in localization for clear
+                    communication and enhanced user experience.</p>
+            </div>
+            <div class="mx-5 py-10 flex flex-col space-y-3  border-t border-t-gray-300">
+                <img src="./image/Chart icon.png" alt="Cable" class="w-5 pb-3 ">
+                <p class=" text-[15px]">Visualize Growth</p>
+                <p class="text-[16px] text-gray-500 ">Generate precise, visually compelling reports that illustrate your
+                    growth trajectories across all regions.</p>
+            </div>
+        </div>
+    </section>
+    <!-- after benefits section start -->
+
+    <!-- body image -->
+
+    <section class="py-5 pb-[50px]">
+        <div class="flex justify-center">
+            <img src="./image/Hero Image.png" alt="body image" class="w-fit md:block hidden">
+            <img src="./image/Hero Image-1.png" alt="body image" class="w-fit md:hidden sm:block hidden">
+            <img src="./image/Hero Image-2.png" alt="body image" class="w-fit sm:hidden block">
+        </div>
+    </section>
+    <!-- body image end -->
+
+    <!-- discover section start -->
+    <section class=" pt-10 max-sm:mx-8 max-md:mx-8 ">
+        <div class="md:flex gap-4  border-b border-b-gray-400 my-12">
+            <div class="border-t border-t-gray-300">
+                <h1 class="font-bold text-4xl py-8">See the Big Picture</h1>
+                <p class="text-[16px] text-gray-500 py-6 md:w-[480px]">Area turns your data into clear, vibrant visuals
+                    that show you exactly what's happening in each
+                    region</p>
+                <ol class="[counter-reset:my-counter] list-none pl-0 py-5 space-y-3">
+                    <li
+                        class="border-t border-t-gray-300 py-4 text-[15px] font-medium pl-4 [counter-increment:my-counter]
+           before:content-[counter(my-counter,decimal-leading-zero)_'._'] before:text-gray-400 before:mr-2 list-inside">
+                        Spot Trends in Seconds: No more digging through numbers.
+                    </li>
+
+                    <li
+                        class="border-t border-t-gray-300 py-4 text-[15px] font-medium pl-4 [counter-increment:my-counter]
+           before:content-[counter(my-counter,decimal-leading-zero)_'._'] before:text-gray-400 before:mr-2 list-inside">
+                        Get Everyone on the Same Page: Share easy-to-understand reports with your team.
+                    </li>
+
+                    <li
+                        class="border-t border-t-gray-300 py-4 text-[15px] font-medium pl-4 [counter-increment:my-counter]
+           before:content-[counter(my-counter,decimal-leading-zero)_'._'] before:text-gray-400 before:mr-2 list-inside">
+                        Make Presentations Pop: Interactive maps and dashboards keep your audience engaged.
+                    </li>
+
+                    <li
+                        class="border-t border-t-gray-300 py-4 text-[15px] font-medium pl-4 [counter-increment:my-counter]
+           before:content-[counter(my-counter,decimal-leading-zero)_'._'] before:text-gray-400 before:mr-2 list-inside">
+                        Your Global Snapshot: Get a quick, clear overview of your entire operation.
+                    </li>
+                </ol>
+
+                <button class="rounded-3xl bg-[#DFECC6] font-bold text-[15px] px-5 py-3 my-3 mb-10 ">
+                    Discover Me
+                </button>
+            </div>
+            <div class="max-sm:flex justify-center py-10 max-md:py-8 mb-10">
+                <img src="./image/Features carousel v1.png" alt="Features" class="w-fit md:block hidden">
+                <img src="./image/Features carousel v1-1.png" alt="Features" class="md:hidden sm:block hidden">
+                <img src="./image/Features carousel v1-2.png" alt="Features" class="sm:hidden block">
+            </div>
+        </div>
+    </section>
+    <!-- discover section end -->
+
+    <!-- chhose section start -->
+    <section>
+        <div class="text-center" id="Specifications">
+            <p class="text-[#9AA57B] my-10">Specs</p>
+            <h1 class="font-bold text-6xl my-4">Why Choose Area?</h1>
+            <p class="px-4 my-10 md:w-[40%] mx-auto text-gray-400">You need a solution that keeps up. That’s why we
+                developed Area. A developer-friendly approach to
+                streamline your business. </p>
+            <button class="rounded-3xl bg-[#DFECC6] font-bold text-[15px] px-5 py-3 my-3 mb-10 ">
+                Discover Me
+            </button>
+        </div>
+    </section>
+    <!-- chhose section end -->
+
+    <!-- table start -->
+    <section class="w-full my-10">
+        <!-- ✅ horizontal scroll only on mobile -->
+        <div class="overflow-x-auto md:overflow-x-visible">
+            <div
+                class="min-w-[700px] grid grid-cols-3 border border-gray-200 rounded-2xl overflow-hidden text-sm text-gray-700 shadow-sm">
+
+                <!-- Header -->
+                <div
+                    class="bg-gray-50 py-4 px-6 font-semibold text-lg text-gray-800 border-b border-gray-200 rounded-tl-2xl">
+                    Area
+                </div>
+                <div class="bg-gray-50 py-4 px-6 font-semibold text-lg text-gray-800 border-b border-gray-200">
+                    WebSurge
+                </div>
+                <div
+                    class="bg-gray-50 py-4 px-6 font-semibold text-lg text-gray-800 border-b border-gray-200 rounded-tr-2xl">
+                    HyperView
+                </div>
+
+                <!-- Row 1 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Ultra-fast browsing
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Fast browsing
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Moderate speeds
+                </div>
+
+                <!-- Row 2 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Advanced AI insights
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Basic AI recommendations
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">No AI assistance
+                </div>
+
+                <!-- Row 3 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Seamless integration
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Restricts customization
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Steep learning curve
+                </div>
+
+                <!-- Row 4 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Advanced AI insights
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Basic AI insights
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">No AI assistance
+                </div>
+
+                <!-- Row 5 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Ultra-fast browsing
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Fast browsing
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 border-b border-gray-200 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Moderate speeds
+                </div>
+
+                <!-- Row 6 -->
+                <div
+                    class="flex items-center gap-2 py-4 px-6 rounded-bl-2xl hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Check icon.png" class="w-4" alt="">Full UTF-8 support
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Potential display errors
+                </div>
+                <div
+                    class="flex items-center gap-2 py-4 px-6 rounded-br-2xl hover:bg-gray-100 hover:-translate-y-[2px] transition-all duration-300 ease-in-out">
+                    <img src="./image/Close icon.png" class="w-4" alt="">Partial UTF-8 support
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- table end -->
+
+    <!-- testimonial section start -->
+    <section class=" pt-10 max-sm:mx-8 max-md:mx-8 mb-12 border-b  border-b-gray-200">
+        <div class="md:flex lg:gap-5 gap-4 my-12 w-full ">
+
+            <div class="max-sm:flex justify-center py-10 max-md:py-8 md:w-[50%]">
+                <img src="./image/Image.png" alt="TESTIMONIAL" class="w-full md:block justify-center hidden">
+                <img src="./image/Image-1.png" alt="Features" class="md:hidden sm:block hidden">
+                <img src="./image/Image-2.png" alt="Features" class="sm:hidden block">
+            </div>
+            <div class="border-t border-t-gray-300 my-10 md:w-[50%] ">
+                <h1
+                    class="font-bold text-xl max-md:text-4xl max-sm:pt-12 md:pt-22 pb-10 md:w-3/4 max-sm:text-[20px] lg:text-4xl lg:pt-32">
+                    “I was skeptical, but Area has completely transformed the way I
+                    manage my business. The data visualizations are so clear and intuitive, and the platform is so easy
+                    to use. I can't imagine running my company without it.”</h1>
+                <div class="flex gap-2 pb-10 ">
+                    <p>John Smith</p>
+                    <p class="text-[#9AA57B]">Head of Data</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- testimonial section end -->
+
+    <!-- how to section start-->
+    <section class=" pt-10 max-sm:mx-8 max-md:mx-8 mb-12 border-b  border-b-gray-200" id="How-to">
+        <div class="md:flex md:justify-between">
+            <h1 class="text-4xl font-bold mb-10"> Map Your Success</h1>
+            <button class="rounded-3xl bg-[#DFECC6] font-bold text-[15px] px-5 py-3 my-3 mb-20 ">
+                Discover Me
+            </button>
+        </div>
+    </section>
+    <!-- how to section end-->
+
+    <!-- after how to  start-->
+    <section>
+        <div class="overflow-x-auto md:overflow-x-visible scroll-smooth">
+            <div class="flex md:grid md:grid-cols-3 gap-6  px-4">
+                <div class="mx-5 py-10  flex flex-col border-t border-t-gray-300">
+                    <p class=" text-[100px] text-start text-gray-500">01</p>
+                    <p class=" text-2xl">Get Started</p>
+                    <p class="text-[16px] text-gray-500 ">With our intuitive setup, you’re up and running in minutes.
+                    </p>
+                </div>
+                <div class="mx-5 py-10  flex flex-col space-y-3  border-t border-t-gray-300">
+                    <p class=" text-[100px] text-start text-gray-500">02</p>
+                    <p class=" text-2xl">Customize and Configure</p>
+                    <p class="text-[16px] text-gray-500 ">Adapt Area to your specific requirements and preferences.</p>
+                </div>
+                <div class="mx-5 py-10  flex flex-col space-y-3  border-t border-t-gray-300">
+                    <p class=" text-[100px] text-start text-gray-500">03</p>
+                    <p class=" text-2xl">Grow Your Business</p>
+                    <p class="text-[16px] text-gray-500 ">Make informed decisions to exceed your goals.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- after how to  end-->
+
+    <!-- footer iamge start -->
+    <section class="my-10 border-b mb-22 max-sm:mx-8 pb-10 border-b-gray-200">
+        <div class="md:block hidden">
+            <img src="./image/Image container.png" alt="home" class=" w-full p-4 h-auto">
+        </div>
+        <div class="md:hidden sm:block hidden">
+            <img src="./image/Image container-1.png" alt="home" class="w-full p-4 h-auto">
+        </div>
+        <div class="sm:hidden block">
+            <img src="./image/Image container-2.png" alt="home" class=" w-full p-4">
+        </div>
+    </section>
+    <!-- footer iamge end -->
+
+    <!-- contact page start -->
+    <section class="my-5 max-sm:mx-4 pb-10 border-b border-b-gray-200" id="Contact">
+        <div class="text-center">
+            <h1 class="font-bold text-3xl my-4">Contact Us</h1>
+            <p class="px-4 my-10 md:w-[40%] mx-auto text-gray-400">Schedule a quick call to learn how Area can turn your
+                regional data into a powerful advantage.
+                streamline your business. </p>
+            <div class="flex  md:w-[40%] mx-auto bg-[#485C11] px-3 space-x-1 py-2 rounded-2xl justify-center mx-5 ">
+                <a href="#" class=" text-white   text-sm font-medium ">Learn
+                    More </a>
+                <img src="./image/Arrow.svg" alt="ero" class="w-2" />
+            </div>
+        </div>
+    </section>
+    <!-- contact page end -->
+    <!-- footer start -->
+    <footer class="max-sm:mx-4 pb-5">
+        <div class="py-5">
+            <ul class="space-y-6 font-bold text-[15px] md:flex gap-5">
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#Specifications">Specifications</a></li>
+                <li><a href="#How-to">How-to</a></li>
+            </ul>
+        </div>
+        <div class="pt-6 flex justify-between items-end gap-5">
+            <div class="pt-3f flex items-end gap-7">
+                <img src="./image/Logo.png" alt="logo">
+                <p class=" text-[#485c11]">© Area. 2025</p>
+            </div>
+            <div>
+                <p class="text-[#485c11]">All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+</body>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById("mobile-menu");
+        const menuBtn = document.getElementById("menu-btn");
+        const closeBtn = document.getElementById("close-btn");
+
+        // Toggle menu visibility
+        menu.classList.toggle("hidden");
+
+        // Toggle icons visibility
+        menuBtn.classList.toggle("hidden");
+        closeBtn.classList.toggle("hidden");
+    }
+
+    // ✅ Hide logo & button only on scroll (desktop/tablet)
+    const logo = document.getElementById("logo");
+    const button = document.getElementById("button");
+
+    window.addEventListener("scroll", () => {
+        const isMobile = window.innerWidth < 640; // Tailwind 'sm' breakpoint (640px)
+
+        if (!isMobile) {
+            // Desktop / tablet behavior
+            if (window.scrollY > 50) {
+                logo.classList.add("opacity-0", "translate-y-[-10px]");
+                button.classList.add("opacity-0", "translate-y-[-10px]");
+            } else {
+                logo.classList.remove("opacity-0", "translate-y-[-10px]");
+                button.classList.remove("opacity-0", "translate-y-[-10px]");
+            }
+        } else {
+            // Mobile: always visible
+            logo.classList.remove("opacity-0", "translate-y-[-10px]");
+            button.classList.remove("opacity-0", "translate-y-[-10px]");
+        }
+    });
+</script>
+
+</html>
